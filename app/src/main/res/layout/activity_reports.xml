@@ -1,0 +1,104 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Expense Breakdown"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Food"/>
+        <TextView android:id="@+id/textFoodValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RM 0.00" android:textStyle="bold"/>
+    </LinearLayout>
+    <ProgressBar android:id="@+id/progressFood" android:layout_width="match_parent" android:layout_height="wrap_content" style="?android:attr/progressBarStyleHorizontal" android:max="100"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Transport"/>
+        <TextView android:id="@+id/textTransportValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RM 0.00" android:textStyle="bold"/>
+    </LinearLayout>
+    <ProgressBar android:id="@+id/progressTransport" android:layout_width="match_parent" android:layout_height="wrap_content" style="?android:attr/progressBarStyleHorizontal" android:max="100"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Bills"/>
+        <TextView android:id="@+id/textBillsValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RM 0.00" android:textStyle="bold"/>
+    </LinearLayout>
+    <ProgressBar android:id="@+id/progressBills" android:layout_width="match_parent" android:layout_height="wrap_content" style="?android:attr/progressBarStyleHorizontal" android:max="100"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Entertainment"/>
+        <TextView android:id="@+id/textEntertainmentValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RM 0.00" android:textStyle="bold"/>
+    </LinearLayout>
+    <ProgressBar android:id="@+id/progressEntertainment" android:layout_width="match_parent" android:layout_height="wrap_content" style="?android:attr/progressBarStyleHorizontal" android:max="100"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Shopping"/>
+        <TextView android:id="@+id/textShoppingValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RM 0.00" android:textStyle="bold"/>
+    </LinearLayout>
+    <ProgressBar android:id="@+id/progressShopping" android:layout_width="match_parent" android:layout_height="wrap_content" style="?android:attr/progressBarStyleHorizontal" android:max="100"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Other"/>
+        <TextView android:id="@+id/textOtherValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RM 0.00" android:textStyle="bold"/>
+    </LinearLayout>
+    <ProgressBar android:id="@+id/progressOther" android:layout_width="match_parent" android:layout_height="wrap_content" style="?android:attr/progressBarStyleHorizontal" android:max="100"/>
+
+    <TextView android:id="@+id/textBalance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Balance: RM 0.00"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#212121"
+        android:layout_marginTop="24dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#E3F2FD"
+        android:padding="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Live Currency API"
+            android:textStyle="bold"
+            android:textColor="#1976D2"/>
+
+        <TextView
+            android:id="@+id/textExchangeRate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fetching live rates..."
+            android:layout_marginTop="8dp"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/buttonShareReport"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Share Monthly Report"
+        android:backgroundTint="#FF9800"
+        android:textColor="@android:color/white"
+        android:padding="16dp"/>
+
+    <Button
+        android:id="@+id/buttonBack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back to Dashboard"
+        android:backgroundTint="#757575"
+        android:textColor="@android:color/white"
+        android:padding="16dp"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>
